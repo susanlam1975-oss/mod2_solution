@@ -1,0 +1,98 @@
+project/
+│── index.html
+│── style.css
+
+
+---
+
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 2 Assignment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="region">
+    <h2 class="title">Section 1</h2>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. 
+      Proin ac orci non magna gravida tincidunt.
+    </p>
+  </section>
+
+  <section class="region">
+    <h2 class="title">Section 2</h2>
+    <p>
+      More dummy text goes here. This should not overlap with the title and 
+      should respect padding from the edges.
+    </p>
+  </section>
+
+  <section class="region">
+    <h2 class="title">Section 3</h2>
+    <p>
+      Another block of text to demonstrate consistent spacing and layout.
+    </p>
+  </section>
+
+</body>
+</html>
+
+
+---
+
+style.css
+
+/* General Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 20px;
+}
+
+/* Section styling */
+.region {
+  border: 2px solid #333; /* Required borders */
+  background-color: #f9f9f9; /* Background color */
+  margin-bottom: 20px; /* Vertical spacing between regions */
+  padding: 20px; /* Padding for dummy text */
+  position: relative; /* Allows absolute positioning of title */
+}
+
+/* Section Title */
+.title {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #333;
+  color: white;
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+/* Responsive Layouts */
+@media (min-width: 768px) {
+  /* Tablet */
+  .region {
+    margin: 20px auto;
+    max-width: 700px;
+  }
+}
+
+@media (min-width: 1024px) {
+  /* Desktop */
+  .region {
+    max-width: 900px;
+  }
+}
